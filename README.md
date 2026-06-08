@@ -25,7 +25,7 @@ A responsive calculator built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-https://karan-codex.github.io/dark-neumorphic-calculator/
+🔗  [View Live Calculator](https://karan-codex.github.io/dark-neumorphic-calculator/)
 
 ## Project Structure
 
